@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251e">
+  <title>Create: Industrial Progression</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">SURVIVAL WORLD PROJECT TRACKER</p>
+      <h1>Create: <span>Industrial Progression</span></h1>
+      <p class="intro">Turn a humble settlement into a connected industrial civilisation. Track your builds, factories, railways and long-term ambitions.</p>
+      <div class="hero-actions">
+        <button id="exportBtn" class="button primary">Export backup</button>
+        <label class="button secondary file-label">Import backup<input id="importFile" type="file" accept=".json,application/json"></label>
+        <button id="resetBtn" class="button quiet">Reset progress</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="overview panel">
+      <div class="overview-heading">
+        <div><p class="eyebrow">YOUR WORLD</p><h2>Progress overview</h2></div>
+        <strong id="overallPercent" class="big-percent">0%</strong>
+      </div>
+      <div class="progress-track"><div id="overallBar" class="progress-fill"></div></div>
+      <div class="stats">
+        <div><strong id="completedCount">0</strong><span>Completed</span></div>
+        <div><strong id="remainingCount">0</strong><span>Remaining</span></div>
+        <div><strong id="phaseCount">0 / 11</strong><span>Phases completed</span></div>
+      </div>
+      <p class="save-note"><span class="save-dot"></span> Progress saves automatically in this browser. Export a backup occasionally.</p>
+    </section>
+
+    <section class="toolbar">
+      <div><p class="eyebrow">YOUR ROADMAP</p><h2>Progression phases</h2></div>
+      <div class="toolbar-actions">
+        <button id="expandAll" class="button secondary small">Expand all</button>
+        <button id="collapseAll" class="button secondary small">Collapse all</button>
+      </div>
+    </section>
+    <div id="phaseList" class="phase-list"></div>
+
+    <section class="toolbar optional-heading">
+      <div><p class="eyebrow">WHENEVER YOU FANCY A SIDE PROJECT</p><h2>Optional projects</h2></div>
+    </section>
+    <div id="optionalList" class="optional-grid"></div>
+
+    <section class="tip panel">
+      <h2>Keep the world enjoyable</h2>
+      <ul>
+        <li>Build factories in locations that make sense instead of putting everything in one building.</li>
+        <li>Give major factories storage, loading areas, power and a transport connection.</li>
+        <li>Automate resources before scaling up production.</li>
+        <li>Use the checklist as inspiration, not a set of rules. Add your own projects whenever you think of them.</li>
+        <li>Make regular backups of your Minecraft world as well as this checklist.</li>
+      </ul>
+    </section>
+    <footer>Made for your Create: Fabric survival world · Your progress is stored locally in this browser.</footer>
+  </main>
+  <script src="tasks.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
